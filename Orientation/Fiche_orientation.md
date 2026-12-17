@@ -5,9 +5,13 @@ Prénom : Victor
 Spécialités en Première : Maths, Physique et SI    
 Spécialités en Terminale : Maths et SI  
 
-**Mes centres d'intérêts :** Mécanique, agriculture, aviation (je suis actuellemnt en train de passer mon BIA)  
+**Mes centres d'intérêts :** 
 
-**Ce que je ne penses PAS faire après le lycée :** Je ne veux pas aller directement dans une école d'ingénieur mais plutôt passer par une voie plus concrète (avec un BUT / BTS).  
+Mécanique, agriculture, aéronautique (je suis actuellement en train de passer mon BIA)  
+
+**Ce que je ne penses PAS faire après le lycée :** 
+
+Je ne veux pas aller directement dans une école d'ingénieur mais plutôt passer par une voie plus concrète (avec un BUT / BTS).  
 
 **Ce que je veux faire après le lycée :**
 
@@ -19,6 +23,7 @@ Spécialités en Terminale : Maths et SI
 
 
 **Mon ressenti sur le début de l'année :**
+
 - En spé maths cela demande beacoup de trvail personnel, beaucoup d'exercces à refaire, regarder des vidéos ...
 - En SI, j'aimerai avoir plus de documents de cours
 - En Philo : assez difficile de suivre le cours donc il faut relire à t^te reposée.
